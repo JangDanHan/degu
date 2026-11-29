@@ -1,0 +1,40 @@
+{
+  "generatedAt": "2026-11-29T19:34:56+09:00",
+  "totalRawRecords": 13141,
+  "eventHours": {
+    "total": 7803,
+    "recordedName": 773,
+    "emptyName": 7030,
+    "invalid": 0,
+    "missingHours2025": 957,
+    "friSatSunRecordedName": 754,
+    "evening17to21RecordedName": 530
+  },
+  "courses": {
+    "total": 2137,
+    "conditionalWeekdayCount": 21,
+    "indefiniteEndCount": 1344,
+    "openUseCount": 76,
+    "versionConflictCount": 0
+  },
+  "parking": {
+    "total": 699,
+    "year2025": 669,
+    "year2026": 30,
+    "p5Total": 75,
+    "p5Full": 32,
+    "p5Crowded": 30,
+    "p5Clear": 13,
+    "conflictCombinations": 20
+  },
+  "detailedEvents": {
+    "total": 2502,
+    "distinctRecords": 1897,
+    "verifiedEventsCount": 0
+  },
+  "caseChecks": {
+    "caseA": true,
+    "caseB1500": true,
+    "caseB1630": true
+  }
+}

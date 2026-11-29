@@ -1,0 +1,126 @@
+{
+  "mode": "processed",
+  "dataVersion": "v20261129-193456",
+  "processedAt": "2026-11-29T19:34:56+09:00",
+  "dateRange": {
+    "start": "2025-01-01",
+    "end": "2026-08-12"
+  },
+  "eventDataRange": {
+    "start": "2025-01-01",
+    "end": "2025-12-31"
+  },
+  "parkingDataRange": {
+    "start": "2025-02-12",
+    "end": "2026-08-12"
+  },
+  "datasets": [
+    {
+      "datasetId": "api-cpm-009",
+      "name": "공연·차량·날씨 연계정보",
+      "sourceUrl": "https://www.data.go.kr/data/15164822/openapi.do",
+      "sourceFiles": [
+        "response_1795938241533.json",
+        "response_1795938279475.json",
+        "response_1795938298586.json",
+        "response_1795938312980.json",
+        "response_1795938335969.json",
+        "response_1795938357816.json",
+        "response_1795938394588.json",
+        "response_1795938407948.json"
+      ],
+      "sha256": {
+        "response_1795938241533.json": "1deeef9a2a3ccee6db37edda593ed2aac3a6918479a4f0c374b04217f0cc8871",
+        "response_1795938279475.json": "c174b5695074c4da4fdd356046e8da0092858decf370e52caa7f0f662c6a70fc",
+        "response_1795938298586.json": "c321b688e90abfaa2c6d0183941ac7b9d3468d3f98224c640ad737915ccc800b",
+        "response_1795938312980.json": "57de8f4e2886988c974e16a157427fc60b98cb661f89d0daff946f23f23b93d6",
+        "response_1795938335969.json": "ac12dee19d60880665d6c2de0375f2ba64fd9cb2cade885bb6b5d2385a07b4e4",
+        "response_1795938357816.json": "d6802a9e16c4a8e85c6ef5d57fc378b44a2a3b16bd6864173eef1a559de3084d",
+        "response_1795938394588.json": "9b2a49cf0a4b07e7f3b74929f3c44326942efeadb7784ffece18a7a47682ed8a",
+        "response_1795938407948.json": "60d6e3fd414c7578c1e9a98a08f619bcfdf3ea99b091faee2e557dd3e7cd172b"
+      },
+      "rawCount": 7803,
+      "processedCount": 7803,
+      "dateRange": {
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "excludedCount": 0,
+      "conflictCount": 0,
+      "missingCount": 957,
+      "licenseChecked": false,
+      "note": "원본 JSON 검증 및 정규화 완료"
+    },
+    {
+      "datasetId": "olympic-sports-courses",
+      "name": "올림픽스포츠센터 강좌정보",
+      "sourceUrl": "https://www.data.go.kr/data/15110953/fileData.do",
+      "sourceFiles": [
+        "한국체육산업개발주식회사_올림픽스포츠센터 강좌정보_20260601.csv"
+      ],
+      "sha256": {
+        "한국체육산업개발주식회사_올림픽스포츠센터 강좌정보_20260601.csv": "1a08d0ca9a71aec87aae3f950432c8dffd2899c7d80107d543b75c9aec8550ee"
+      },
+      "rawCount": 2137,
+      "processedCount": 2137,
+      "dateRange": {
+        "start": "1990-01-01",
+        "end": "2026-05-31"
+      },
+      "excludedCount": 0,
+      "conflictCount": 0,
+      "missingCount": 0,
+      "licenseChecked": false,
+      "note": "CP949→UTF-8 변환 및 요일·기간·버전 정규화 완료"
+    },
+    {
+      "datasetId": "parking-congestion",
+      "name": "주차장 혼잡도 정보",
+      "sourceUrl": "https://www.data.go.kr/data/15164156/fileData.do",
+      "sourceFiles": [
+        "한국체육산업개발주식회사_주차장 혼잡도 정보_20260812.csv"
+      ],
+      "sha256": {
+        "한국체육산업개발주식회사_주차장 혼잡도 정보_20260812.csv": "5a657a990df35555fa38234712e9b9f0876bde38bb4bf73077b6f4c539700332"
+      },
+      "rawCount": 699,
+      "processedCount": 699,
+      "dateRange": {
+        "start": "2025-02-12",
+        "end": "2026-08-12"
+      },
+      "excludedCount": 0,
+      "conflictCount": 20,
+      "missingCount": 0,
+      "licenseChecked": false,
+      "note": "CP949→UTF-8 변환 및 구역+시각 상충 분류 완료"
+    },
+    {
+      "datasetId": "olympic-detailed-events",
+      "name": "올림픽공원 상세 공연정보",
+      "sourceUrl": "https://www.data.go.kr/data/3037877/openapi.do",
+      "sourceFiles": [
+        "response_1795941244956.json",
+        "response_1795941297051.json",
+        "response_1795941347744.json"
+      ],
+      "sha256": {
+        "response_1795941244956.json": "909baf6c4a8a0ec476060407314c8070b4ff72b53c70016b3a637965ea86e904",
+        "response_1795941297051.json": "813a1e59c7ceba73c44a75ed3d44375783b9396413b3cd3239b9a05829255507",
+        "response_1795941347744.json": "e4ce05e174050bbfd8bd7cc568d5d14d1f740dc54b23ef7c90755929ae573181"
+      },
+      "rawCount": 2502,
+      "processedCount": 0,
+      "dateRange": {
+        "start": null,
+        "end": null
+      },
+      "excludedCount": 0,
+      "conflictCount": 0,
+      "missingCount": 0,
+      "licenseChecked": false,
+      "note": "보조 원본 검증 완료 · HTML 미노출 · 별도 확정 일정 없음"
+    }
+  ],
+  "missingRawFiles": []
+}
